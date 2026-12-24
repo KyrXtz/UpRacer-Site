@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>UpRacer: race my run</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b1230; color: #fff; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+  main { padding: 24px; max-width: 420px; }
+  h1 { font-style: italic; margin: 0 0 8px; }
+  #code { font: 700 38px/1.2 ui-monospace, monospace; letter-spacing: .12em; padding: 14px; border: 2px solid #ffc71f; border-radius: 12px; margin: 20px 0; user-select: all; }
+  a { display: block; margin: 12px 0; padding: 14px; border-radius: 12px; background: #1fa347; color: #fff; font-weight: 700; text-decoration: none; }
+  a.store { background: #1f52b8; }
+  p { color: #b9c8f5; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Race my run in UpRacer</h1>
+  <div id="found" hidden>
+    <div id="code"></div>
+    <a id="open">Open the game</a>
+    <p>No game yet? Install it, then type this code under Friends on the home screen.</p>
+  </div>
+  <p id="none">This link has no challenge code.</p>
+  <a class="store" href="https://play.google.com/store/apps/details?id=com.kyrxtz.upracer">Android</a>
+</main>
+<script>
+  // Only a well-formed code is shown or passed on.
+  var code = (new URLSearchParams(location.search).get("code") || "").toUpperCase();
+  if (/^[A-HJ-NP-Z2-9]{8}$/.test(code)) {
+    document.getElementById("code").textContent = code;
+    document.getElementById("open").href = "upracer://c/" + code;
+    document.getElementById("found").hidden = false;
+    document.getElementById("none").hidden = true;
+  }
+</script>
+</body>
+</html>
