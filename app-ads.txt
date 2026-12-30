@@ -1,4 +1,4 @@
-OWNERDOMAIN=upracer.ddns.net
+OWNERDOMAIN=kyrxtz-games.ddns.net
 ironsrc.com, 708893, DIRECT
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
