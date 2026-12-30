@@ -1,7 +1,7 @@
 # Games site
 
 Home page for the games of Kyr Xtz, served at https://kyrxtz-games.ddns.net/. The old address,
-https://upracer.ddns.net/, must keep working: apps already installed open their privacy and challenge links there.
+`upracer.ddns.net`, was retired on 2026-12-31. App versions built before the move still link to it.
 
 | Path | What |
 |---|---|
@@ -16,6 +16,6 @@ pages, `/app-ads.txt` has to be at the root, and `/orerivals/privacy.html`, `/qu
 apps and their store pages.
 
 Moving to another address: links inside the site are relative. Change `kyrxtz-games.ddns.net` in the `og:image` lines and in
-`app-ads.txt`, and keep the old addresses working for the apps already installed.
+`app-ads.txt`, then the links in the apps and on their store pages. Installed apps keep the old links until they are updated.
 
 Static HTML and one `styles.css`. No build step. The heading font is Barlow Condensed (SIL Open Font License, see `fonts/`).
